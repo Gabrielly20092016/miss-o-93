@@ -1,0 +1,442 @@
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+   font-size: 50px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(149, 21, 180);
+}
+
+.botao1{
+     display: flex;
+    flex-direction: column; /* coloca um embaixo do outro */
+    align-items: center;    
+    gap: 15px;        
+}
+
+.botao1 button{
+    width: 320px;
+    height: 100px;
+    font-size: 32px;
+    background-color: rgb(175, 105, 206);
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;     
+}
+
+/* Isso são as imagens da primeira tela inicial */
+.imagem1{
+    text-align: center;
+}
+
+.imagem2{
+    text-align: center;
+}
+/* Isso é um titulo da página inicial  */
+
+
+h1{
+font-size:80px;
+text-align: center;
+font-family:'Times New Roman', Times, serif;
+}
+    
+
+/*  Página de login*/
+.seta {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 30px;
+}
+
+h2 {
+    color: black;
+    font-size: 70px;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: rgb(157, 70, 238);
+}
+
+/* LOGIN */
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.login input {
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* BOTÃO LOGIN */
+.lg {
+    background-color: #b06cd9;
+    color: white;
+    width: 180px;
+    height: 40px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* LINK */
+a {
+    text-decoration: none;
+}
+
+/* OU */
+.ou {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.ou hr {
+    flex: 1;
+    border: none;
+    border-top: 2px solid #0f0b0b;
+}
+
+/* GOOGLE */
+.botao-google {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.google-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: white;
+    border: 2px solid #080808;
+    border-radius: 10px;
+
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.google-btn img {
+    width: 20px;
+    height: 20px;
+}
+
+/* Pagina de cadastro */
+.seta {
+    position:absolute;
+    top: 10px;
+    left: 10px;
+    width: 30px;
+}
+
+.luna{
+    text-align: center;
+}
+.luna img{
+  width: 730px;
+  height:500px;
+}
+
+/*  Ese e para o titulo de crie sua conta */
+.cria{
+ text-align: center;
+ font-size: 35px;
+}
+
+#formCadastro{
+    width: 320px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formCadastro input[type="text"],
+#formCadastro input[type="email"],
+#formCadastro input[type="tel"],
+#formCadastro input[type="password"]{
+    padding: 12px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#formCadastro label{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+   color:#bd54ff
+}
+
+#formCadastro label a{
+    text-decoration: none;
+}
+
+#formCadastro button{
+    padding: 12px;
+    border:1px solid black;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #b06cd9;
+}
+
+#formCadastro button:hover{
+    opacity: 0.9;
+}
+
+
+.ou hr {
+    width:100%;
+    flex: 1;
+    border: none;
+    border-top: 2px solid #0f0b0b;
+}
+
+.botao-google{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.google-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: white;
+    border: 2px solid #080808;
+    border-radius: 10px;
+
+    font-size: 18px;
+    color: #333;
+    cursor: pointer;
+}
+
+.google-btn img{
+    width: 20px;
+    height: 20px;
+}
+
+p{ 
+    font-size:25px;
+    color: rgb(86, 20, 114);
+}
+
+
+footer{
+    background-color: rgba(186, 118, 250, 0.733);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Esqueceu senha */ 
+
+#formNovaSenha h2{
+    text-align: center;
+  color: #5B21B6;
+}
+
+#formNovaSenha{
+
+    width: 350px;
+    margin: 100px auto; /* centraliza horizontalmente */
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: #0f0b0b;
+    background-color: #EDE4FF;
+}
+
+
+#formNovaSenha button{
+    background-color: #8B5CF6;
+    color: white;
+}
+
+body{
+    background-color: #EDE4FF;
+}
+
+
+
+/* pagina sos */
+
+.sos-box{
+    width: 600px;
+    height: 250px;
+    background-color: #eec4ff;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.ajuda{
+    font-size: 22px;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.botao-sos{
+    width: 200px;
+    height: auto;
+    cursor: pointer;
+}
+
+.alerta{
+    font-size: 20px;
+    color: black;
+    margin-top: 20px;
+}
+
+.seta {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 30px;
+}
+
+.menu-opcoes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.opcao{
+    width: 320px;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.opcao:hover{
+    background-color: #e7abff;
+}
+
+.icone{
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.linha{
+    width:100%;
+    height: 2px;
+    background-color: black;
+    margin: 20px auto;
+}
+
+.barra-menu{
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.item-menu{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.item-menu img{
+    width: 40px;
+    height: 40px;
+}
+
+.item-menu p{
+    margin-top: 5px;
+    color: black;
+    font-size: 14px;
+}
+
+.modal{
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.janela{
+    width: 350px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.janela h2{
+    color: #000;
+    font-size: 24px;
+}
+
+.janela p{
+    color: #555;
+    margin: 20px 0;
+}
+
+.enviar{
+    width: 100%;
+    height: 45px;
+    border: none;
+    background-color: #ff5a36;
+    color: white;
+    border-radius:8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cancelar{
+    width: 100%;
+    height: 45px;
+    margin-top: 10px;
+    background-color: white;
+    color: #8B5CF6;
+    border: 2px solid #8B5CF6;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botao-sos{
+    cursor: pointer;
+}

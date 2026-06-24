@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página SOS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>SafeHer</h1>
+
+    <a href="pagina_inicial.html">
+        <img src="imagem/seta.png" alt="Voltar" class="seta">
+    </a>
+
+    <img src="imagem/menu.png" alt="Menu" class="menu">
+
+    <div class="sos-box">
+
+        <p class="ajuda">PRECISA DE AJUDA?</p>
+
+        <img src="imagem/botão.sos.png"
+             alt="Botão SOS"
+             class="botao-sos"
+             onclick="abrirModal()">
+
+        <p class="alerta">TOQUE PARA ENVIAR O ALERTA</p>
+
+    </div>
+
+    <div class="menu-opcoes">
+
+        <button class="opcao">
+            Compartilhar localização
+            <img src="imagem/localizacao.png" class="icone" alt="Localização">
+        </button>
+
+        <button class="opcao">
+            Contatos de confiança
+            <img src="imagem/contatos.png" class="icone" alt="Contatos">
+        </button>
+
+        <button class="opcao">
+            Histórico de alertas
+            <img src="imagem/alertas.png" class="icone" alt="Alertas">
+        </button>
+
+        <button class="opcao">
+            Gravador de voz
+            <img src="imagem/gravador.png" class="icone" alt="Gravador">
+        </button>
+
+        <button class="opcao">
+            Configurações
+            <img src="imagem/configuracao.png" class="icone" alt="Configurações">
+        </button>
+
+    </div>
+
+    <div class="linha"></div>
+
+    <div class="barra-menu">
+
+        <div class="item-menu">
+            <a href="pagina_inicial.html">
+                <img src="imagem/home.png" alt="Home">
+                <p>Home</p>
+            </a>
+        </div>
+
+        <div class="item-menu">
+            <img src="imagem/contatos.png" alt="Contatos">
+            <p>Contatos</p>
+        </div>
+
+        <div class="item-menu">
+            <img src="imagem/alertas.png" alt="Alertas">
+            <p>Alertas</p>
+        </div>
+
+    </div>
+
+<!--isso e uma janela para aparecer a mgs de confirmação dop envio-->
+
+
+    <div id="modal" class="modal">
+
+        <div class="janela">
+
+            <h2>Enviar alerta agora?</h2>
+
+            <p>
+                Seus contatos de emergência serão notificados com sua localização em tempo real.
+            </p>
+
+            <button class="enviar">
+                ENVIAR ALERTA
+            </button>
+
+            <button class="cancelar" onclick="fecharModal()">
+                CANCELAR
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        function abrirModal(){
+            document.getElementById("modal").style.display = "flex";
+        }
+
+        function fecharModal(){
+            document.getElementById("modal").style.display = "none";
+        }
+
+    </script>
+
+</body>
+</html>

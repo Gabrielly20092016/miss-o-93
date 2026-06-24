@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página cadastro</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Cor de fundo da tela -->
+<body 
+style="background-color: #F1ECFA;">
+</body>
+
+    
+<!--  a imagem de cadastro -->
+ <div class="luna">
+<img src="imagem/imagem do cadastro.png">
+</div>
+
+
+<!--  Isso e para a seta -->
+<a href="pagina_login.html">
+<img src="imagem/seta.png" alt="Voltar" class="seta">
+</a>
+<br><br>
+
+<!-- Titulo da tela -->
+<h1 class="cria"> Crie sua conta</h1>
+</div>
+
+
+
+<!-- Criação da conta -->
+
+<form action="#" method="post" id="formCadastro">
+
+    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+    <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+    <input type="tel" id="telefone" name="telefone" placeholder="Digite seu telefone" required>
+
+    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+
+    <!-- para confimar que ela leu o uso e politica de dados -->
+    <label>
+        <input type="checkbox" required>
+        Li e aceito os Termos de Uso e a Política de Privacidade.
+    </label>
+
+
+ <button type="button" onclick="criarConta()">Criar conta</button>
+
+<script>
+function criarConta() {
+    salvarDados(); // primeiro salva
+    window.location.href = "pagina_sos.index.html"; // depois redireciona
+}
+</script>
+
+<script>
+function salvarDados() {
+    let nome = document.getElementById("nome").value;
+    let email = document.getElementById("email").value;
+    let telefone = document.getElementById("telefone").value;
+    let senha = document.getElementById("senha").value;
+
+    localStorage.setItem("nome", nome);
+    localStorage.setItem("email", email);
+    localStorage.setItem("telefone", telefone);
+    localStorage.setItem("senha", senha);
+
+  alert("Cadastro salvo com sucesso, " + nome + "!");
+}
+</script>
+
+
+<!-- Issso e a barra -->
+ <div class="ou">
+  <hr>
+  <p>Ou</p>
+  <hr>
+  </div>
+
+
+  <!-- Botão da google  -->
+  <div class="botao-google">
+    <button class="google-btn">
+        <a href="https://accounts.google.com/">
+        <img src="imagem/google.webp" alt="Google">
+        <span>Entrar com Google</span>
+    </button>
+    </a>
+</div>
+<p>Já Tem conta?<a href="pagina_login.html">Entrar</a></p>
+
+
+</body>
+</html>
